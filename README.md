@@ -69,7 +69,7 @@
 
 * Bitcoin -
 
-[![BTC](https://img.shields.io/badge/Bitcoin-FF9900?logo=bitcoin&logoColor=white)](bitcoin:address?amount=amount_to_send&label=account_label&message=message)
+[![BTC](https://img.shields.io/badge/Bitcoin-FF9900?logo=bitcoin&logoColor=white)](bitcoin:address?amount=0.00075&label=donation&message=btc_donation)
 
 * Ethereum -
 
